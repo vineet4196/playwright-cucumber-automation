@@ -1,0 +1,36 @@
+{
+  "name": "playwright-cucumber-automation",
+  "version": "1.0.0",
+  "description": "This repository provides an automation framework built with Playwright and Cucumber. Playwright is used as the core library for browser and UI and API automation, while Cucumber as the test runner to support behavior‑driven development (BDD)",
+  "main": "cucumber.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vineet4196/playwright-cucumber-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/vineet4196/playwright-cucumber-automation/issues"
+  },
+  "homepage": "https://github.com/vineet4196/playwright-cucumber-automation#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.2",
+    "allure-commandline": "^2.38.1",
+    "allure-cucumberjs": "^3.7.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.1"
+  }
+}
