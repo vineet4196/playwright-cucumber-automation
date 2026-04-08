@@ -6,7 +6,7 @@
 
 **2. Execute below commands to install required package for setup framework**
 
-`npm install -D @playwright/test typescript ts-node @cucumber/cucumber allure-commandline allure-cucumberjs  @types/node`
+`npm install -D @playwright/test typescript ts-node @cucumber/cucumber @types/node tsconfig-paths`
 
 **3. Install dotenv dependency required for storing senstive information**
 

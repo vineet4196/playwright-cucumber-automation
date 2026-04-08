@@ -1,39 +1,32 @@
 module.exports = {
   default: {
-    //  Feature files (UI + API)
     paths: [
       'tests/ui/features/**/*.feature',
       'tests/api/features/**/*.feature'
     ],
 
-    require: [
-      // MUST be first
+    // 🔥 THIS is the important fix
+    requireModule: [
       'ts-node/register',
-      'tsconfig-paths/register',
+      'tsconfig-paths/register'
+    ],
 
-      // Shared context
+    require: [
       'tests/world/**/*.ts',
-
-      // Hooks
       'tests/hooks/**/*.ts',
-
-      // Step definitions
       'tests/ui/step-definitions/**/*.ts',
       'tests/api/step-definitions/**/*.ts'
     ],
 
     format: [
       'progress',
-      'allure-cucumberjs/reporter'
+      'summary',
+      'json:reports/report.json',
+      'html:reports/report.html'
     ],
 
-    parallel: 4,
-    retry: 2,
-
-    publishQuiet: true,
-
-    formatOptions: {
-      snippetInterface: 'async-await'
-    }
+   parallel: 2,
+   retry: 2,
+    publishQuiet: true
   }
 };

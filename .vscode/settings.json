@@ -2,5 +2,5 @@
   "cucumberautocomplete.steps": [
     "tests/**/step-definitions/*.ts"
   ],
-  "cucumberautocomplete.syncfeatures": "tests/**/*.feature"
+  "cucumberautocomplete.syncfeatures": "tests/**/features/*.feature"
 }
