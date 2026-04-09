@@ -327,8 +327,11 @@ Set breakpoints by clicking line numbers in your step definition files.
 
 ---
 
-## Continuous Integration
+## Execution Result
+<img width="1530" height="793" alt="image" src="https://github.com/user-attachments/assets/3b672bee-cc4f-492d-b048-b9d945d88ac1" />
+<img width="1566" height="677" alt="image" src="https://github.com/user-attachments/assets/302222e3-b6e6-4f0c-a974-92ecb7b3bc33" />
+<img width="806" height="462" alt="image" src="https://github.com/user-attachments/assets/cc71a6a7-316f-4896-89b9-8f73b9b2ee31" />
 
-This framework works well with CI/CD systems like GitHub Actions, Jenkins, or GitLab CI. The JSON report can be parsed by these systems to display results in dashboards.
 
-Example: After running tests, you can generate test summaries, send reports to stakeholders, or block merges if tests fail.
+
+
