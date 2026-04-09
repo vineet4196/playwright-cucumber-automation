@@ -1,0 +1,475 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "pet-api-crud-operations;verify-that-a-pet-can-be-created,-retrieved,-updated,-and-deleted-successfully",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Verify that a pet can be created, retrieved, updated, and deleted successfully",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 14422900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I create a new pet",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1232673499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "response status should be 200",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2097499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "response should contain valid pet data",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1005700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "I fetch the pet by id",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 297237699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "response status should be 200",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 373800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "fetched pet should match created pet",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1292599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I update the pet name to \"UpdatedDog\"",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 299509199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "response status should be 200",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 212000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "response should reflect updated name \"UpdatedDog\"",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:70"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 919400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "I delete the pet",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 296583499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "response status should be 200",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 212799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 21,
+            "name": "I fetch the pet by id",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 297344100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 22,
+            "name": "response status should be 404",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 167800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1076900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 1
+          },
+          {
+            "name": "@pet",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "pet-api-crud-operations;verify-that-fetching-a-pet-with-an-invalid-id-returns-404-not-found-error",
+        "keyword": "Scenario",
+        "line": 25,
+        "name": "Verify that fetching a pet with an invalid id returns 404 not found error",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 14504599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "I fetch pet with invalid id",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1232827299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "response status should be 404",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2047199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1108400
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 1
+          },
+          {
+            "name": "@pet",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "pet-api-crud-operations",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Pet API CRUD operations",
+    "tags": [
+      {
+        "name": "@api",
+        "line": 1
+      },
+      {
+        "name": "@pet",
+        "line": 1
+      }
+    ],
+    "uri": "tests\\api\\features\\pet.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "pet-store-order-management-via-api;verify-that-a-pet-order-can-be-placed,-retrieved,-and-deleted-successfully",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Verify that a pet order can be placed, retrieved, and deleted successfully",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1001100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 6,
+            "name": "I place a new pet order",
+            "match": {
+              "location": "tests\\api\\step-definitions\\store.steps.ts:9"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 301812700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "response status should be 200",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 443900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "response should contain valid order data",
+            "match": {
+              "location": "tests\\api\\step-definitions\\store.steps.ts:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1435000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "I fetch the order by id",
+            "match": {
+              "location": "tests\\api\\step-definitions\\store.steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 301640699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "response status should be 200",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 202400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "fetched order should match created order",
+            "match": {
+              "location": "tests\\api\\step-definitions\\store.steps.ts:40"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 699099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "I delete the order",
+            "match": {
+              "location": "tests\\api\\step-definitions\\store.steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 300485900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "response status should be 200",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 199099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I fetch the order by id",
+            "match": {
+              "location": "tests\\api\\step-definitions\\store.steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 298265800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "response status should be 404",
+            "match": {
+              "location": "tests\\api\\step-definitions\\pet.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 189800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 662800
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@api",
+            "line": 1
+          },
+          {
+            "name": "@store",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "pet-store-order-management-via-api",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "Pet store order management via API",
+    "tags": [
+      {
+        "name": "@api",
+        "line": 1
+      },
+      {
+        "name": "@store",
+        "line": 1
+      }
+    ],
+    "uri": "tests\\api\\features\\store.feature"
+  }
+]

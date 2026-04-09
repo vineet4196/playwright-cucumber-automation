@@ -1,0 +1,39 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Cucumber Tests",
+      "type": "node",
+      "request": "launch",
+
+      "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber.js",
+
+      "args": [
+        "--require-module",
+        "ts-node/register",
+
+        "--require-module",
+        "tsconfig-paths/register",
+
+        "--require",
+        "tests/world/**/*.ts",
+
+        "--require",
+        "tests/hooks/**/*.ts",
+
+        "--require",
+        "tests/api/step-definitions/**/*.ts",
+
+        "tests/api/features/**/*.feature"
+      ],
+
+      "env": {
+        "TS_NODE_PROJECT": "tsconfig.json"
+      },
+
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}
