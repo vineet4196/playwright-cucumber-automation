@@ -97,10 +97,7 @@ These tests verify ordering functionality:
 
 ### UI Tests (Login)
 
-Tests for user login workflow (currently set up but empty, ready for your tests):
-- Login page element locations
-- Login button functionality
-- Error message handling
+Tests for user login workflow (currently set up but empty, this framework can be used as ui automation as well):
 
 ---
 
